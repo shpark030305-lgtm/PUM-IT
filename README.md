@@ -3,6 +3,7 @@
 **2026 소셜임팩트리그**
 
 팀 프로젝트 부문 현대해상 소셜프론티어상 수상(2026.11.28)
+팀원: 윤예린(팀장), 노희민, 박수호
 
 <img width="529" height="491" alt="image" src="https://github.com/user-attachments/assets/235aae9e-1acb-4cf9-8007-107ce57a79fb" />
 
