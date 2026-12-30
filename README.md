@@ -1,6 +1,17 @@
 # 품앗이 PUM-IT | 경주 상인 공유마켓
 
+**2026 소셜임팩트리그**
+
+팀 프로젝트 부문 현대해상 소셜프론티어상 수상(2026.11.28)
+
+<img width="529" height="491" alt="image" src="https://github.com/user-attachments/assets/235aae9e-1acb-4cf9-8007-107ce57a79fb" />
+
+
 [일삼꾼의 품앗이 기획](https://github.com/shpark030305-lgtm/PUM-IT)을 기반으로 만든 다중 사용자 웹 MVP입니다. 상인이 빈 주방이나 객실을 등록하면 다른 상인이 이용을 신청하고 제공자가 승인합니다. 이용 완료 후 거래액의 2%를 지역 회복기금으로 모의 집계합니다.
+
+<img width="3920" height="3720" alt="image" src="https://github.com/user-attachments/assets/4f6f9f5a-9f72-45f1-b1d3-9c1febc44974" />
+
+
 
 <p align="center">
 <img src="screens/home.png" width="30%" alt="공유마켓 홈">
